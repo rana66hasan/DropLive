@@ -210,7 +210,7 @@ function App() {
     fetchItems()
   }, [])
   useEffect(() => {
-    const socket = io('http://localhost:4000')
+    const socket = io('https://droplive-p5e8.noconfig.online')
 
     socket.on('online_users', (count) => {
       setOnlineUsers(count)
