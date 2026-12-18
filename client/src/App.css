@@ -1,0 +1,680 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+/* =========================
+   Global
+========================= */
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f5eee7;
+  background: #211916;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top right, #38271f 0%, transparent 45%),
+    #211916;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================
+   Main Layout
+========================= */
+
+.app {
+  width: min(1200px, 90%);
+  margin: auto;
+  padding: 35px 0 60px;
+}
+
+.dashboard {
+  padding-top: 60px;
+}
+
+/* =========================
+   Header
+========================= */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #49372e;
+}
+
+.header h1 {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.header h1 span {
+  color: #c8753d;
+}
+
+.online-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d3c4b8;
+  font-size: 14px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #8eaa7a;
+  box-shadow: 0 0 10px #8eaa7a66;
+}
+
+/* =========================
+   Welcome
+========================= */
+
+.welcome {
+  width: 100%;
+  max-width: 760px;
+  margin-bottom: 35px;
+}
+
+.subtitle {
+  color: #c8753d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.welcome h2 {
+  max-width: 700px;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+  margin-bottom: 16px;
+}
+
+.description {
+  color: #b6a69a;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 490px;
+}
+
+/* =========================
+   Daily Inspiration
+========================= */
+
+.quote-card {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 35px;
+  padding: 25px 30px;
+  background: linear-gradient(120deg, #38271f, #30231f);
+  border: 1px solid #594132;
+  border-radius: 16px;
+}
+
+.quote-card::before {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  top: -65px;
+  right: -35px;
+  border-radius: 50%;
+  background: #c8753d12;
+}
+
+.quote-card h3 {
+  color: #e5a16e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.quote-card p {
+  color: #f5eee7;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 800px;
+  margin-bottom: 12px;
+}
+
+.quote-card span {
+  display: block;
+  color: #b6a69a;
+  font-size: 13px;
+}
+
+.quote-card button {
+  margin-top: 18px;
+  padding: 9px 17px;
+  background: transparent;
+  color: #e5a16e;
+  border: 1px solid #80573e;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.quote-card button:hover {
+  background: #c8753d;
+  color: white;
+  border-color: #c8753d;
+}
+
+/* =========================
+   Upload Section
+========================= */
+
+.upload-section {
+  background: #30231f;
+  border: 1px dashed #80604d;
+  border-radius: 18px;
+  padding: 40px 25px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.upload-section:hover {
+  border-color: #c8753d;
+  background: #382822;
+}
+
+.upload-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: #49352b;
+  color: #e5a16e;
+  font-size: 30px;
+}
+
+.upload-section h3 {
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.upload-section p {
+  color: #b6a69a;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.upload-section input[type="text"],
+.upload-section textarea {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto 14px;
+  padding: 13px 15px;
+  background: #241b17;
+  color: #f5eee7;
+  border: 1px solid #594236;
+  border-radius: 9px;
+  outline: none;
+  transition: border-color 0.25s;
+}
+
+.upload-section textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.upload-section input[type="text"]:focus,
+.upload-section textarea:focus {
+  border-color: #c8753d;
+}
+
+.upload-section input::placeholder,
+.upload-section textarea::placeholder {
+  color: #907d70;
+}
+
+.upload-button {
+  display: inline-block;
+  background: #c8753d;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-button:hover {
+  background: #dd8a50;
+  transform: translateY(-2px);
+}
+
+.upload-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.upload-section small {
+  display: block;
+  color: #99877a;
+  margin-top: 17px;
+  font-size: 12px;
+}
+
+.selected-file {
+  margin: 12px auto;
+  color: #a9bd91;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.upload-section .upload-error {
+  color: #e58b75;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+/* =========================
+   Files Section
+========================= */
+
+.files-section {
+  margin-top: 60px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-heading .subtitle {
+  margin-bottom: 10px;
+}
+
+.section-heading h3 {
+  font-size: 25px;
+}
+
+.section-heading > span {
+  color: #b6a69a;
+  font-size: 13px;
+}
+
+/* Empty State */
+
+.empty-state {
+  background: #2a201c;
+  border: 1px solid #49372e;
+  border-radius: 15px;
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.empty-state h4 {
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.empty-state p {
+  color: #a99789;
+  font-size: 14px;
+}
+
+/* Files Grid */
+
+.files-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+  width: 100%;
+  align-items: stretch;
+}
+
+/* File Card */
+
+.file-card {
+  min-width: 0;
+  background: #30241f;
+  border: 1px solid #49372e;
+  border-radius: 14px;
+  padding: 18px;
+  overflow: hidden;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.file-card:hover {
+  transform: translateY(-4px);
+  border-color: #80573e;
+}
+
+/* Image Preview */
+
+.file-preview {
+  display: block;
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* PDF Preview */
+
+.pdf-preview {
+  height: 175px;
+  background: #403029;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.pdf-preview span {
+  font-size: 32px;
+  font-weight: 800;
+  color: #e99b65;
+}
+
+.pdf-preview a {
+  color: #f5eee7;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.pdf-preview a:hover {
+  color: #e5a16e;
+}
+
+/* File Details */
+
+.file-card h4 {
+  margin-bottom: 8px;
+  color: #f5eee7;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.file-card p {
+  color: #b9a79b;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Delete Button */
+
+.delete-button {
+  margin-top: 15px;
+  padding: 9px 16px;
+  background: transparent;
+  color: #e58b75;
+  border: 1px solid #8e5144;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.delete-button:hover {
+  background: #8e5144;
+  color: white;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 600px) {
+  .app {
+    width: 92%;
+    padding-top: 25px;
+  }
+
+  .dashboard {
+    padding-top: 40px;
+  }
+
+  .header {
+    padding-bottom: 20px;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .online-status {
+    font-size: 12px;
+  }
+
+  .welcome {
+    margin-bottom: 28px;
+  }
+
+  .welcome h2 {
+    font-size: clamp(34px, 9vw, 44px);
+    letter-spacing: -1px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .quote-card {
+    padding: 22px 18px;
+    margin-bottom: 28px;
+  }
+
+  .quote-card p {
+    font-size: 15px;
+  }
+
+  .upload-section {
+    padding: 32px 15px;
+  }
+
+  .files-section {
+    margin-top: 45px;
+  }
+
+  .section-heading h3 {
+    font-size: 21px;
+  }
+
+  .files-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+/* Welcome - Centered Hero */
+
+.welcome {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.welcome .subtitle {
+  margin-bottom: 14px;
+}
+
+.welcome h2 {
+  max-width: 100%;
+  margin: 0 auto 16px;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.welcome .description {
+  max-width: 750px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .welcome {
+    margin-bottom: 30px;
+  }
+
+  .welcome h2 {
+    font-size: clamp(32px, 8vw, 42px);
+    letter-spacing: -1px;
+    line-height: 1.18;
+  }
+
+  .welcome .description {
+    font-size: 14px;
+    padding: 0 8px;
+  }
+}
+/* Upload Buttons Spacing */
+
+.upload-section label.upload-button {
+  margin-right: 7px;
+  margin-bottom: 10px;
+}
+
+.upload-section button.upload-button {
+  margin-left: 7px;
+  margin-bottom: 10px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .upload-section label.upload-button,
+  .upload-section button.upload-button {
+    margin: 6px 4px;
+  }
+}
+.image-link {
+  display: block;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.image-link .file-preview {
+  transition: transform 0.3s ease;
+}
+
+.image-link:hover .file-preview {
+  transform: scale(1.04);
+}
+.like-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.like-section button {
+  background: #2d2925;
+  color: #e8a15a;
+  border: 1px solid #514337;
+  border-radius: 10px;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.like-section button:hover {
+  background: #e8a15a;
+  color: #211d19;
+  transform: translateY(-2px);
+}
+
+.like-section span {
+  color: #b9ada0;
+  font-size: 13px;
+}
+/* Card Actions */
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.edit-button,
+.delete-button {
+  flex: 1;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.edit-button {
+  background: #332d26;
+  color: #e8a15a;
+  border: 1px solid #6b5138;
+}
+
+.edit-button:hover {
+  background: #e8a15a;
+  color: #211d19;
+}
+
+.card-actions .delete-button {
+  margin-top: 0;
+}
+.upload-section > button:not(.upload-button) {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: transparent;
+  color: #b9ada0;
+  border: 1px solid #514337;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.upload-section > button:not(.upload-button):hover {
+  background: #332d26;
+  color: #ffffff;
+  border-color: #e8a15a;
+}
