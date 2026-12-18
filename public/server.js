@@ -11,7 +11,10 @@ const cors = require("cors")
 const app = express()
 const server = http.createServer(app)
 app.use(cors({
-    origin: "http://localhost:5173"
+    origin: [
+        "http://localhost:5173",
+        process.env.CLIENT_URL
+    ].filter(Boolean)
 }))
 
 app.use(express.json())
