@@ -5,8 +5,11 @@ let io
 const initializeSocket = (httpServer) => {
     io = new Server(httpServer, {
         cors: {
-            origin: "*",
-            methods: ["GET", "POST", "DELETE"]
+            origin: [
+                "http://localhost:5173",
+                process.env.CLIENT_URL
+            ].filter(Boolean),
+            methods: ["GET", "POST", "DELETE", "PUT"]
         }
     })
 
