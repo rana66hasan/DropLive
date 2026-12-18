@@ -265,7 +265,7 @@ function App() {
 
       {/* Header */}
       <header className="header">
-        <h1>DropLive<span>.</span></h1>
+        <h1>Rana <span>.</span> DropLive</h1>
 
         <div className="online-status">
           <span className="status-dot"></span>

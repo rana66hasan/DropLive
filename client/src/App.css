@@ -678,3 +678,36 @@ button {
   color: #ffffff;
   border-color: #e8a15a;
 }
+/* Center Daily Inspiration */
+.quote-card {
+  width: 100%;
+  text-align: center;
+}
+
+.quote-card p {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.quote-card span {
+  text-align: center;
+}
+/* Center Files Section Heading */
+.section-heading {
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.section-heading .subtitle {
+  text-align: center;
+}
+
+.section-heading h3 {
+  text-align: center;
+}
+
+.section-heading > span {
+  text-align: center;
+}
